@@ -27,16 +27,28 @@ body {
   display: flex;
   flex-wrap: wrap;
   padding: 10px;
+  gap: 8px;
 }
 
 /* add transitions later */
 .button {
   padding: 20px;
-  font-size: 20px;
-  margin: 6px;
+  font-size: 18px;
   border: none;
-  border-radius: 5px;
-  width: 20%;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex: 1 1 20%;
+  min-width: 60px;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.button.zero {
+  flex: 0 0 calc(50% - 4px);
 }
 
 .clear {
